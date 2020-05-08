@@ -17,15 +17,15 @@ When the player reaches the Cooking stage of the game, they will be given the op
 
 Upon successful completion of these mini-games, the player can be treated to a boost to their stats or abilities, more than the meal would have initially given if they cook the meal particularly well. If they fail, then they will only get the base boost, with no additional benefit. 
 
-The current minigames we have planned are listed below:
-- Temperature Mini-Game
+The current minigames we have planned are listed below
+- Temperature Mini-Game:
 The player will adjust the temperature of their stove using the relevant keys to their gaming set up. By keeping the heat in a sweet spot for as long as possible, they will make sure they don't overcook the meal. Making sure it stays within the perfect range that will make the mouth water.
 
-- Chopping Mini-game
+- Chopping Mini-game:
 The player will be charged with chopping up ingredients for their meal. By mashing the appropriate button or key, they will make sure they have everything finely cut for the perfect presentation or bite-sized chunks for the meal. Ideally, the button will cycle between one button/key and another after each ingredient has finished being finely diced.
 
-- Saute Mini-game
+- Saute Mini-game:
 This cooking mini-game will charge the player with pressing the right buttons/keys at the right time to properly saute the meal they are preparing. Done correctly, the player will produce a meal with a flavorful exterior with amazing texture and colour. 
 
-- Stirring Mini-Game
+- Stirring Mini-Game:
 With the appropriate mouse or analog sticks, the player will mix together the ingredients. Done well, the ingredients will harmonize perfectly into a mix of flavors.
