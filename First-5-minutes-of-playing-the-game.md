@@ -1,4 +1,4 @@
-Player sits down and sees the title screen.
+**Player sits down and sees the title screen.**
 
 Options are:
 Start
@@ -6,7 +6,7 @@ Options
 Instructions
 Exit
 
-Presses start:
+**Presses start:**
 - Cutscene starts, giving context to the player about what the story is and an idea of what goal they're trying to achieve (>1min)
 - Player sees (chef character) run onto screen from the left, Chef says something like "let's go harvest some meat!" and from then the player can control the chef character
 - Basic hud with health and empty meat-stock and frenzy bar is displayer
@@ -18,4 +18,5 @@ Presses start:
 - Player presses button and frenzy is activated, turning the chef berserk and letting the Player kill enemies easier for a short time 
 - Frenzy wears off and player continues through level
 
+**End Summary:**
 Levels will run for around 10 minutes before player is able to reach the end and progress to the Cooking game mode. So this is how much one player would experience in 5 minutes of picking up the game. If player enjoys the first 5 minutes it's assumed they would want to finish the level to see what's next.
