@@ -1,7 +1,9 @@
 # How levels will be set out in both game modes (Harvesting and Cooking) -
 
 Each 'Harvesting' level will be set up in a 2D Side-Scrolling perspective. The player, as one could guess, will progress from left to right, navigating platforming obstacles and fighting enemies for the Meat that they will drop. These levels may also include small hidden areas that can house special rewards for the player, or other such pick ups. Collecting Meat, among other resources, is one of the primary goals of the player. Depending on how far they get within any given biome, they may also encounter a Boss enemy that may yield much more Meat and resources.  
-Afterwards, the player is then brought to the 'Cooking' level, where they can use the Meat and other ingredients they have collected through each of their outings to improve their character's abilities. Making future encounters and potential bosses a little easier for them to deal with. 
+Afterwards, the player is then brought to the 'Cooking' level, where they can use the Meat and other ingredients they have collected through each of their outings to cook meals for the townspeople and earn gold. Afterwards using that gold to improve their character's abilities. Making future encounters and potential bosses a little easier for them to deal with.
+
+Also with a selection of recipes, should that be presented in the upgrade menu, where after you finish cooking if you killed a certain boss/collected enough gold you can buy a different/better recipe to use next time.  
 
 # Assets that will be in the levels -
 
