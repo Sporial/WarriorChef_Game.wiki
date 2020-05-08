@@ -3,7 +3,7 @@
 The art style for Warrior Chef is very consistent throughout the whole project. Composed of a solid blue and white monochromatic art palette, the backgrounds are digitally painted instead of modelled. The style and art for this game are not heavily “realistic”, but falls between cartoonish, painted and realism. An example, and heavily used inspiration for Warrior Chef, would be the works and art by Studio Ghibli. 
 
 The Ghibli art style has inspired the design of not only the background but the mob creatures too. They are disproportionate as well as based off of animals and food to create a number of uniquely designed animal-food hybrids. The foliage and buildings utilise both sharp and rounded edges/shapes, with lightly used textures and undefined forms which mirrors that of the design for both the Warrior Chef character, the mobs and the game assets. 
-The Warrior Chef has sharp edges, on the characters form as well as the characters weapons. This is contrasted by the rounded forms of the foliage in the background layers of the levels but is not alienated as all of the game assets utilise the same colour palette, the same painting style swell as having that balance of different shapes. 
+The Warrior Chef character has sharp edges, on the characters form as well as the characters weapons. This is contrasted by the rounded forms of the foliage in the background layers of the levels but is not alienated as all of the game assets utilise the same colour palette, the same painting style swell as having that balance of different shapes. 
 
 Within the colour palette, the blue colours used in the game are not at all heavily saturated and become increasingly desaturated the further away an object appears. This creates a monochromatic and dark, grungy aesthetic while also creating depth and atmosphere.
 
@@ -50,3 +50,5 @@ User Interface illustrations.
 Mini-game animations - including chopping animation, sauté animation, temperature game animation and stirring game animations.
 
 Mobs (Burger Frog, Prawn Bull, custard bun) -  including mob designs and mob animations.
+
+_art assets are availible in art asset folder for Warrior Chef art repository_
