@@ -1,4 +1,4 @@
-The Art Style:
+**The Art Style:**
 
 The art style for Warrior Chef is very consistent throughout the whole project. Composed of a solid blue and white monochromatic art palette, the backgrounds are digitally painted instead of modelled. The style and art for this game are not heavily “realistic”, but falls between cartoonish, painted and realism. An example, and heavily used inspiration for Warrior Chef, would be the works and art by Studio Ghibli. 
 
@@ -27,10 +27,11 @@ The background is the most back layer for the mini-game level. This background, 
 - The foreground.
 The foreground is the most forward layer of the mini-game level. It consists only of the “Stall” object, used in the gameplay interactable by the player's character, as well as a "Standing Board”. The Stall is the only object interactable on the foreground layer, but the player will appear behind both the stall and the standing board. Not only does this create the appearance of depth and atmosphere in the game but it also provides a sense of continuity.  The foreground layer utilises the same colours as the background layer and the rest of the levels to provide unity to the appearance of the game. 
 
-_Future Plans for the Games Backgrounds: _
+_Future Plans for the Games Backgrounds:_
 _Still to be implemented are any changes in the backgrounds design which would be influenced by the “upgrade system” during the gameplay. These changes in the background would help to progress the story of the gameplay, by incorporating upgrades in the town illustrated in the mid-ground layer of the main game levels as well as the background in the mini-game level to show the progression of the player's character throughout the story._
 
 **The Art Assets Needed:**
+
 Main level background - including the layers background, midground, foreground.
 Mini level background - including layers background and foreground. 
 Playable character Warrior chef - including all rig animations (walk, jump, run, fight, thrust, eating/consuming).
