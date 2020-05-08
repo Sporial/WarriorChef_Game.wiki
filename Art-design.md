@@ -1,0 +1,3 @@
+-Art style
+-Aesthetic and any inspiration used 
+- What art is needed animation inclusive
