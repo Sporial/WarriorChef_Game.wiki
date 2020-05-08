@@ -8,6 +8,7 @@ The Warrior Chef has sharp edges, on the characters form as well as the characte
 Within the colour palette, the blue colours used in the game are not at all heavily saturated and become increasingly desaturated the further away an object appears. This creates a monochromatic and dark, grungy aesthetic while also creating depth and atmosphere.
 
 **Background design for:**
+
 **Main game levels:**
 
 The background for the main gameplay and its levels consists of three layers.
@@ -33,11 +34,19 @@ _Still to be implemented are any changes in the backgrounds design which would b
 **The Art Assets Needed:**
 
 Main level background - including the layers background, midground, foreground.
+
 Mini level background - including layers background and foreground. 
+
 Playable character Warrior chef - including all rig animations (walk, jump, run, fight, thrust, eating/consuming).
+
 Chef’s Stall - including smoke and fire animations.
+
 Chef’s weapon - Huge knife, including all animations in relation to playable character’s motions.
+
 All icons - including meat and heart icons for level gameplay.
+
 User Interface illustrations. 
+
 Mini-game animations - including chopping animation, sauté animation, temperature game animation and stirring game animations.
+
 Mobs (Burger Frog, Prawn Bull, custard bun) -  including mob designs and mob animations.
